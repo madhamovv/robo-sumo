@@ -1,0 +1,15 @@
+Signal,Arduino pin,XY-160D connection,Notes
+ENA,D3,ENA,Left motor PWM/speed
+IN1,D4,IN1,Left motor direction
+IN2,D5,IN2,Left motor direction
+ENB,D11,ENB,Right motor PWM/speed
+IN3,D9,IN3,Right motor direction
+IN4,D10,IN4,Right motor direction
+LEFT_TRIG,A1,Left ultrasonic TRIG,Output
+LEFT_ECHO,A0,Left ultrasonic ECHO,Input
+FRONT_TRIG,A3,Front ultrasonic TRIG,Output
+FRONT_ECHO,A2,Front ultrasonic ECHO,Input
+RIGHT_TRIG,A5,Right ultrasonic TRIG,Output
+RIGHT_ECHO,A4,Right ultrasonic ECHO,Input
+BTN,D2,Push button,INPUT_PULLUP; button connects to GND
+SIG,D13,LED/buzzer signal,Use suitable current limiting/driver circuit
