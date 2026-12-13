@@ -38,6 +38,11 @@ L293D is typically rated around 600 mA continuous per channel, subject to the ex
 
 The original firmware does not establish battery, regulator, or motor-supply wiring. Do not infer these connections from the pin map.
 
+## Documentation
+
+- [Settings manual (Uzbek)](docs/SETTINGS-MANUAL-UZ.md)
+- [Shared firmware notes](docs/SHARED-FIRMWARE-NOTES.md)
+
 ## Build
 
 Open the `.ino` file in the matching variant folder with Arduino IDE. Select the correct board and port. The sketches use Arduino's built-in `EEPROM` library.
